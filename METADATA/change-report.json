@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-mako",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.3.10-1",
+        "old": "1.3.10-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-mako",
+        "old": "python3-mako"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.3.10",
+        "old": "1.3.10"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "mako-1.3.10.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "6153dce11f9e65c8bac612e51a5def54741c7c738187bc678104860e9da1017c",
+      "exists_in_core": true,
+      "new_sha256": "6153dce11f9e65c8bac612e51a5def54741c7c738187bc678104860e9da1017c",
+      "old_lock_sha256": "6153dce11f9e65c8bac612e51a5def54741c7c738187bc678104860e9da1017c"
+    },
+    "spec_file": "python3-mako.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-mako",
+  "run_id": "20260427T175349Z"
+}
